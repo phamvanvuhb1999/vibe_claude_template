@@ -1,0 +1,55 @@
+## OS
+.DS_Store
+Thumbs.db
+
+## Editors / IDEs
+.idea/
+.vscode/
+
+## Env files (keep examples committed)
+.env
+.env.*
+!.env.example
+
+## Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+## Python virtual environments (uv / venv)
+.venv/
+venv/
+ENV/
+env/
+
+## Build / packaging
+build/
+dist/
+*.egg-info/
+
+## Node / Vite (ui)
+ui/node_modules/
+ui/dist/
+ui/.vite/
+ui/.eslintcache
+
+## Logs
+*.log
+
+## Claude setups
+.claude
+CLAUDE.md
+
+## Local files
+/api/uploads
+
+.fixtures/
